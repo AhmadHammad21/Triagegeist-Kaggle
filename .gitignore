@@ -1,0 +1,54 @@
+# Claude / AI tooling
+.claude/
+*.claude
+
+# Data files (too large + competition rules)
+train.csv
+test.csv
+chief_complaints.csv
+patient_history.csv
+sample_submission.csv
+
+# Model artifacts
+*.npy
+cv_metrics.json
+
+# Executed notebooks (keep only clean source)
+eda_executed.ipynb
+submission_notebook_executed.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environments
+.env
+.venv
+env/
+venv/
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.jupyter/
+
+# Logs & temp
+*.log
+*.tmp
+*.bak
